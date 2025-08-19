@@ -1,0 +1,9 @@
+langgraph
+langchain-core
+langchain-community
+langchain_groq
+langsmith
+langchain_tavily
+ipykernel
+fastapi[uvicorn]
+streamlit
